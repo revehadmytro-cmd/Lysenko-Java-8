@@ -1,0 +1,1 @@
+public enum EBookFormat { PDF, EPUB, MOBI }

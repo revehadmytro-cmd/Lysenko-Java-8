@@ -1,0 +1,1 @@
+public enum EBookType { PUBLIC, RESTRICTED }

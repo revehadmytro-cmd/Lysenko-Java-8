@@ -1,0 +1,1 @@
+public record File(String url, EBookFormat format, long size, EBookType type) {}

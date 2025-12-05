@@ -1,0 +1,1 @@
+public record Reader(String firstName, String lastName, String readerId) {}
